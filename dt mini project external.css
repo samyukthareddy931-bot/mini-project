@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fc;
+    color: #333;
+}
+
+header {
+    background: #25245c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #171735;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc70;
+}
+
+section {
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.hero {
+    background: #dedbff;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    color: #25245c;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #25245c;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #25245c;
+    margin-bottom: 20px;
+}
+
+#about p {
+    margin: 12px;
+    line-height: 1.6;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span {
+    background: #25245c;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.project h3 {
+    color: #25245c;
+    margin-bottom: 15px;
+}
+
+.project p {
+    margin: 12px 0;
+}
+
+.project a {
+    display: inline-block;
+    background: #25245c;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#contact {
+    background: #dedbff;
+    line-height: 2;
+}
+
+#contact a {
+    color: #25245c;
+}
+
+footer {
+    background: #171735;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .project {
+        width: 100%;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+}
